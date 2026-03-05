@@ -1,0 +1,93 @@
+# Setup Instructions
+
+## 1. Clone the Repository
+
+Download the project from GitHub.
+
+```
+git clone https://github.com/your-username/your-repository-name.git
+```
+
+## 2. Navigate to Project Folder
+
+```
+cd your-repository-name
+```
+
+## 3. Install Required Dependencies
+
+Install all required Python libraries.
+
+```
+pip install -r requirements.txt
+```
+
+## 4. Go to Source Folder
+
+```
+cd src
+```
+
+## 5. Run the Application
+
+Start the Streamlit application.
+
+```
+streamlit run app.py
+```
+
+## 6. Open in Browser
+
+After running the command, Streamlit will automatically open the application in your browser.
+
+If it does not open automatically, go to:
+
+```
+http://localhost:8501
+```
+
+## 7. How to Use the System
+
+1. **Register User**
+
+   * Enter a name.
+   * Capture face images using the webcam.
+
+2. **Train Model**
+
+   * Click the "Train Model" button to train the face recognition system.
+
+3. **Take Attendance**
+
+   * Start the camera.
+   * The system will detect and recognize faces.
+
+4. **Admin Dashboard**
+
+   * View recorded attendance.
+   * Download attendance records as CSV.
+
+## 8. Project Structure
+
+```
+ProjectName/
+¦
++-- src/
++-- docs/
++-- README.md
++-- requirements.txt
++-- architecture.png
++-- demo_video_link.txt
++-- setup_instructions.md
+```
+
+## 9. Requirements
+
+* Python 3.x
+* Webcam
+* Internet connection (for installing libraries)
+
+## 10. Notes
+
+* Make sure your webcam is connected and accessible.
+* If you add new users, retrain the model before taking attendance.
